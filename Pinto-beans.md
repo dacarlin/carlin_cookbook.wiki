@@ -14,3 +14,7 @@ To cook the beans, combine in a pot
 + **1 jalapeño or other chile, seeds and stem removed**
 
 and bring to a boil. Reduce heat to low simmer and cook until beans are tender, an hour or so
+
+### References 
+
++ [Cooks Illustrated on brining beans](https://www.cooksillustrated.com/how_tos/5803-salty-soak-for-beans)
