@@ -5,7 +5,9 @@ Season a
 with 
 
 **salt**
+
 **black pepper**
+
 **garlic powder** 
 
 and set aside. Over medium-high heat, heat a cast iron pan. Once the pan is hot, add 
