@@ -10,7 +10,7 @@ with
 
 and set aside. Over medium-high heat, heat a cast iron pan. Once the pan is hot, add 
 
-**splash of olive oil** 
++ **splash of olive oil** 
 
 and lay the steak away from you. The meat should sizzle immediately. Cook over medium-high heat until one side is nicely browned. Flip, and cook till the other side is nicely browned. 
 
