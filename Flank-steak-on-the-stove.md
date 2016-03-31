@@ -1,6 +1,6 @@
 Season a 
 
-> **1-2 lb. flank steak**
+> 1-2 lb. flank steak
 
 with 
 
