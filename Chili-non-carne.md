@@ -1,5 +1,3 @@
-# *Chile non carne*
-
 An incredibly great vegan chili based on a recipe from Cook's Illustrated (not linking to it because it's behind a stupid paywall). Feel free to experiment with the kinds of chile powder that you use, and make sure to use at least 2 different kinds. A lot of the flavor of dishes like this comes from the layers of chile flavor. 
 
 Chop 
